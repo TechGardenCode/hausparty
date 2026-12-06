@@ -1,5 +1,4 @@
 import type { NextConfig } from "next";
-import { withSentryConfig } from "@sentry/nextjs";
 
 const nextConfig: NextConfig = {
   output: "standalone",
@@ -31,12 +30,4 @@ const nextConfig: NextConfig = {
   },
 };
 
-export default withSentryConfig(nextConfig, {
-  org: "tech-garden",
-  project: "hausparty",
-  silent: true,
-  disableLogger: true,
-  sourcemaps: {
-    disable: true,
-  },
-});
+export default nextConfig;

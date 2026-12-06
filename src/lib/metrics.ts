@@ -46,7 +46,7 @@ export const rateLimitDecisionsTotal = new Counter({
   registers: [reg],
 });
 
-// External fetch (YouTube / SoundCloud / Edmtrain / OpenPanel proxy).
+// External fetch (YouTube / SoundCloud / Edmtrain).
 export const externalFetchDuration = new Histogram({
   name: "hausparty_external_fetch_duration_seconds",
   help: "External fetch duration in seconds, by target and outcome (ok|timeout|error)",

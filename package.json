@@ -14,8 +14,6 @@
     "validate:dev": "bash scripts/local-validate.sh --dev"
   },
   "dependencies": {
-    "@openpanel/nextjs": "^1.4.0",
-    "@sentry/nextjs": "^10.48.0",
     "clsx": "^2.1.1",
     "drizzle-orm": "^0.45.2",
     "ioredis": "^5.10.1",
