@@ -70,9 +70,6 @@ jobs:
 
       - name: Nudge homelab writer
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        uses: peter-evans/repository-dispatch@28959ce8df70de7be546dd1250a005dd32156697 # v4.0.1
-        with:
-          token: ${{ secrets.HOMELAB_DISPATCH_TOKEN }}
-          repository: TechGardenCode/homelab
-          event-type: update-image
-          client-payload: '{"app": "hausparty"}'
+        env:
+          GH_TOKEN: ${{ secrets.HOMELAB_NUDGE_TOKEN }}
+        run: gh workflow run update-image-tag.yml -R TechGardenCode/homelab --ref main
